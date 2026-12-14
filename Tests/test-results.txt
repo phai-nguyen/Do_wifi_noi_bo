@@ -1,0 +1,5 @@
+PASS bidirectional; bytes upload=18099863552 download=17780572160; loopback only 28957.73 / 28448.17 Mbps
+PASS wrong PIN
+PASS non-local address rejected
+PASS cancellation during transfer
+PASS server cancellation while waiting
